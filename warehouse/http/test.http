@@ -1,0 +1,10 @@
+POST http://localhost:52918/api/products/update-stock
+Content-Type: application/json
+
+
+{
+  "id": 5,
+  "name": "Laptop Lenovo",
+  "price": "100.00",
+  "stockQuantity": 5
+}
